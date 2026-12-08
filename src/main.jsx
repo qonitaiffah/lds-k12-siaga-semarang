@@ -3,6 +3,8 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import './index.css'
 import { DataProvider } from './lib/data'
+import { AuthProvider } from './lib/auth'
+import RequireAdmin from './components/RequireAdmin'
 import Layout from './components/Layout'
 import Home from './pages/Home'
 const Analytics = lazy(() => import('./pages/Analytics'))
@@ -12,18 +14,20 @@ const wrap = el => <Suspense fallback={<div className="container" style={{ paddi
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
+    <AuthProvider>
     <DataProvider>
       <BrowserRouter>
         <Routes>
           <Route element={<Layout />}>
             <Route index element={<Home />} />
-            <Route path="analitik" element={wrap(<Analytics />)} />
-            <Route path="data" element={wrap(<DataPage />)} />
+            <Route path="analitik" element={<RequireAdmin>{wrap(<Analytics />)}</RequireAdmin>} />
+            <Route path="data" element={<RequireAdmin>{wrap(<DataPage />)}</RequireAdmin>} />
             <Route path="admin" element={wrap(<Admin />)} />
             <Route path="*" element={<Home />} />
           </Route>
         </Routes>
       </BrowserRouter>
     </DataProvider>
+    </AuthProvider>
   </StrictMode>,
 )

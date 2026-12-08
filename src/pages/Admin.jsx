@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import Papa from 'papaparse'
-import { LayoutDashboard, Building2, Phone, CircleDollarSign, Activity, Upload, History, LogOut, Plus, Pencil, Trash2, Download, Search, X, ShieldCheck } from 'lucide-react'
+import { LayoutDashboard, Building2, Phone, CircleDollarSign, Activity, Upload, History, LogOut, Plus, Pencil, Trash2, Download, Search, X, ShieldCheck, BarChart3, Database } from 'lucide-react'
+import { useNavigate } from 'react-router-dom'
 import { supabase } from '../lib/supabase'
 import { useData } from '../lib/data'
 import { FACILITY_CATEGORIES, PRICING, VERIFICATION } from '../lib/constants'
@@ -115,12 +116,16 @@ function Login() {
 }
 
 function AdminShell({ email }) {
+  const nav = useNavigate()
   const [view, setView] = useState('ringkasan')
   const items = [['ringkasan', 'Kualitas data', LayoutDashboard], ...Object.entries(SCHEMAS).map(([k, s]) => [k, s.label, s.icon]), ['import', 'Import / Export', Upload], ['riwayat', 'Riwayat perubahan', History]]
   return (
     <div className="admin-shell">
       <aside className="admin-side">
         {items.map(([k, l, I]) => <button key={k} className={view === k ? 'active' : ''} onClick={() => setView(k)}><I size={16} />{l}</button>)}
+        <div style={{ borderTop: '1px solid rgba(255,255,255,.08)', margin: '10px 0' }} />
+        <button onClick={() => nav('/analitik')}><BarChart3 size={16} />Dashboard analitik</button>
+        <button onClick={() => nav('/data')}><Database size={16} />Data & metodologi</button>
         <div style={{ borderTop: '1px solid rgba(255,255,255,.08)', margin: '10px 0', paddingTop: 10, fontSize: 12, color: '#7f92b8', paddingLeft: 12 }}>{email}</div>
         <button onClick={() => supabase.auth.signOut()}><LogOut size={16} />Keluar</button>
       </aside>

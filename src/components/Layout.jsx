@@ -1,14 +1,18 @@
 import { useState } from 'react'
 import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { Siren, Map, BarChart3, Database, ShieldCheck, Menu, Phone } from 'lucide-react'
+import { useAuth } from '../lib/auth'
 
 export default function Layout() {
   const [open, setOpen] = useState(false)
   const loc = useLocation()
+  const { isAdmin } = useAuth()
   const links = [
     { to: '/', label: 'Cari Bantuan', icon: Map, end: true },
-    { to: '/analitik', label: 'Analitik', icon: BarChart3 },
-    { to: '/data', label: 'Data & Metodologi', icon: Database },
+    ...(isAdmin ? [
+      { to: '/analitik', label: 'Analitik', icon: BarChart3 },
+      { to: '/data', label: 'Data & Metodologi', icon: Database },
+    ] : []),
     { to: '/admin', label: 'Admin', icon: ShieldCheck },
   ]
   return (
