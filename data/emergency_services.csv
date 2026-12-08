@@ -1,0 +1,185 @@
+facility_id,emergency_category,relevance,capability_note,capability_verified,source_url
+SMG-001,medis,3,Menerima semua laporan kedaruratan dan meneruskan ke instansi terkait,True,https://www.rctiplus.com/news/detail/terkini/4662615/situasi-darurat-butuh-layanan-ambulans-kini-cukup-hubungi-nomor-112
+SMG-001,kecelakaan,3,Menerima semua laporan kedaruratan dan meneruskan ke instansi terkait,True,https://www.rctiplus.com/news/detail/terkini/4662615/situasi-darurat-butuh-layanan-ambulans-kini-cukup-hubungi-nomor-112
+SMG-001,kebakaran,3,Menerima semua laporan kedaruratan dan meneruskan ke instansi terkait,True,https://www.rctiplus.com/news/detail/terkini/4662615/situasi-darurat-butuh-layanan-ambulans-kini-cukup-hubungi-nomor-112
+SMG-001,bencana,3,Menerima semua laporan kedaruratan dan meneruskan ke instansi terkait,True,https://www.rctiplus.com/news/detail/terkini/4662615/situasi-darurat-butuh-layanan-ambulans-kini-cukup-hubungi-nomor-112
+SMG-001,kriminalitas,3,Menerima semua laporan kedaruratan dan meneruskan ke instansi terkait,True,https://www.rctiplus.com/news/detail/terkini/4662615/situasi-darurat-butuh-layanan-ambulans-kini-cukup-hubungi-nomor-112
+SMG-001,sar,3,Menerima semua laporan kedaruratan dan meneruskan ke instansi terkait,True,https://www.rctiplus.com/news/detail/terkini/4662615/situasi-darurat-butuh-layanan-ambulans-kini-cukup-hubungi-nomor-112
+SMG-001,evakuasi,3,Menerima semua laporan kedaruratan dan meneruskan ke instansi terkait,True,https://www.rctiplus.com/news/detail/terkini/4662615/situasi-darurat-butuh-layanan-ambulans-kini-cukup-hubungi-nomor-112
+SMG-002,medis,3,"Ambulans gawat darurat (Perwal 54/2016 jo. 22/2019), dipanggil lewat 112",True,https://peraturan.bpk.go.id/Download/192244/perwal22_2019.pdf
+SMG-002,kecelakaan,3,Ambulans gawat darurat,True,https://peraturan.bpk.go.id/Download/192244/perwal22_2019.pdf
+SMG-002,evakuasi,2,Transportasi pasien,True,https://peraturan.bpk.go.id/Download/192244/perwal22_2019.pdf
+SMG-003,kebakaran,3,Pemadaman kebakaran,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-003,evakuasi,3,Penyelamatan (rescue) - PPID Kota Semarang,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-003,bencana,2,Dukungan penanganan bencana,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-004,kebakaran,3,Pemadaman kebakaran,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-004,evakuasi,3,Penyelamatan (rescue) - PPID Kota Semarang,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-004,bencana,2,Dukungan penanganan bencana,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-005,kebakaran,3,Pemadaman kebakaran,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-005,evakuasi,3,Penyelamatan (rescue) - PPID Kota Semarang,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-005,bencana,2,Dukungan penanganan bencana,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-006,kebakaran,3,Pemadaman kebakaran,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-006,evakuasi,3,Penyelamatan (rescue) - PPID Kota Semarang,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-006,bencana,2,Dukungan penanganan bencana,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-007,kebakaran,3,Pemadaman kebakaran,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-007,evakuasi,3,Penyelamatan (rescue) - PPID Kota Semarang,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-007,bencana,2,Dukungan penanganan bencana,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-008,kebakaran,3,Pemadaman kebakaran,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-008,evakuasi,3,Penyelamatan (rescue) - PPID Kota Semarang,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-008,bencana,2,Dukungan penanganan bencana,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-009,kebakaran,3,Pemadaman kebakaran,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-009,evakuasi,3,Penyelamatan (rescue) - PPID Kota Semarang,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-009,bencana,2,Dukungan penanganan bencana,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-010,kebakaran,3,Pemadaman kebakaran,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-010,evakuasi,3,Penyelamatan (rescue) - PPID Kota Semarang,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-010,bencana,2,Dukungan penanganan bencana,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/
+SMG-011,bencana,3,Penanggulangan bencana; posko 24 jam,True,https://bpbd.semarangkota.go.id/Kontak
+SMG-011,evakuasi,2,Evakuasi korban bencana,False,https://bpbd.semarangkota.go.id/Kontak
+SMG-012,sar,3,Pencarian dan pertolongan; siaga 24 jam,True,https://semarang.basarnas.go.id/storage/files/6/Tahun%202023/Laporan%20Kinerja%20KPP%20Semarang%202023.pdf
+SMG-012,evakuasi,3,Pertolongan dan evakuasi,True,https://semarang.basarnas.go.id/storage/files/6/Tahun%202023/Laporan%20Kinerja%20KPP%20Semarang%202023.pdf
+SMG-012,bencana,2,Operasi SAR saat bencana,True,https://semarang.basarnas.go.id/storage/files/6/Tahun%202023/Laporan%20Kinerja%20KPP%20Semarang%202023.pdf
+SMG-013,medis,3,Ya - IGD level IV,True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-013,kecelakaan,3,Ya - IGD level IV,True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-014,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-014,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-015,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-015,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-016,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-016,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-017,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-017,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-018,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-018,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-019,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-019,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-020,medis,3,Ya - IGD,True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-020,kecelakaan,3,Ya - IGD,True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-021,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-021,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-022,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-022,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-023,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-023,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-024,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-024,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-025,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-025,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-026,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-026,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-027,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-027,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-028,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-028,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-029,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-029,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-030,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-030,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-031,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-031,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-032,medis,3,"Ya - IGD (datang langsung, triase)",True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-032,kecelakaan,3,"Ya - IGD (datang langsung, triase)",True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-033,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-033,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-034,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-034,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-035,medis,3,Ya - Gawat Darurat Umum 24 jam,True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-035,kecelakaan,3,Ya - Gawat Darurat Umum 24 jam,True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-036,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-036,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-037,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-037,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-038,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-038,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-039,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-039,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-040,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-040,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-041,medis,2,RS khusus bedah; IGD belum diverifikasi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-041,kecelakaan,2,RS khusus bedah; IGD belum diverifikasi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-042,medis,1,RS khusus (RSK Jiwa); kemampuan gawat darurat umum belum diverifikasi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-043,medis,2,Ya - Gawat Darurat Umum 24 jam,True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-044,medis,2,Ya - Gawat Darurat Umum 24 jam,True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-045,medis,1,RS khusus (RSK Gigi dan Mulut); kemampuan gawat darurat umum belum diverifikasi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-046,medis,1,RS khusus (RSK Gigi dan Mulut); kemampuan gawat darurat umum belum diverifikasi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-047,medis,1,RS khusus (RSIA); kemampuan gawat darurat umum belum diverifikasi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-048,medis,1,RS khusus (RSIA); kemampuan gawat darurat umum belum diverifikasi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-049,medis,1,RS khusus (RSIA); kemampuan gawat darurat umum belum diverifikasi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-050,medis,1,RS khusus (RSIA); kemampuan gawat darurat umum belum diverifikasi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-051,medis,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-051,kecelakaan,2,RS umum; layanan IGD belum diverifikasi dari sumber resmi,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0
+SMG-052,medis,1,RS khusus (RSIA); kemampuan gawat darurat umum belum diverifikasi,False,https://dinkes.semarangkota.go.id/assets/file/Profil%20Kesehatan%20Kota%20Semarang%20Tahun%202025.pdf
+SMG-053,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-054,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-055,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-056,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-057,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-058,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-059,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-060,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-061,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-062,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-063,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-064,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-065,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-066,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-067,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-068,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-069,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-070,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-071,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-072,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-073,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-074,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-075,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-076,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-077,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-078,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-079,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-080,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-081,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-082,medis,1,Puskesmas non perawatan - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-083,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-084,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-085,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-086,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-087,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-088,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-089,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-090,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-091,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-092,medis,2,Puskesmas perawatan (rawat inap) - bukan IGD rumah sakit; untuk pertolongan pertama/rujukan,False,http://dinkes.semarangkota.go.id/index.php/content/menu/11
+SMG-093,kriminalitas,3,Laporan kriminalitas,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-093,kecelakaan,3,Satlantas - penanganan kecelakaan lalu lintas,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-094,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-094,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-095,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-095,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-096,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-096,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-097,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-097,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-098,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-098,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-099,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-099,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-100,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-100,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-101,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-101,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-102,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-102,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-103,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-103,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-104,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-104,kecelakaan,2,Laporan kecelakaan,True,https://infomudik.semarangkota.go.id/halaman/daftar/12
+SMG-105,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://idalamat.com/alamat/43931/polsek-tembalang-semarang
+SMG-105,kecelakaan,2,Laporan kecelakaan,True,https://idalamat.com/alamat/43931/polsek-tembalang-semarang
+SMG-106,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://seputarsemarang.com/kantor-polisi-semarang/
+SMG-106,kecelakaan,2,Laporan kecelakaan,True,https://seputarsemarang.com/kantor-polisi-semarang/
+SMG-107,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://seputarsemarang.com/kantor-polisi-semarang/
+SMG-107,kecelakaan,2,Laporan kecelakaan,True,https://seputarsemarang.com/kantor-polisi-semarang/
+SMG-108,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://seputarsemarang.com/kantor-polisi-semarang/
+SMG-108,kecelakaan,2,Laporan kecelakaan,True,https://seputarsemarang.com/kantor-polisi-semarang/
+SMG-109,kriminalitas,3,Laporan kriminalitas di wilayah sektor,True,https://seputarsemarang.com/kantor-polisi-semarang/
+SMG-109,kecelakaan,2,Laporan kecelakaan,True,https://seputarsemarang.com/kantor-polisi-semarang/
+SMG-110,kriminalitas,2,Tingkat provinsi,True,https://seputarsemarang.com/kantor-polisi-semarang/

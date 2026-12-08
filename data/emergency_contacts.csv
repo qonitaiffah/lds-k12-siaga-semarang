@@ -1,0 +1,167 @@
+facility_id,contact_type,phone_number,whatsapp_number,contact_purpose,is_emergency_line,source_url,verification_date,verification_status
+SMG-001,hotline,112,,Call Center 112 - semua kedaruratan (gratis),True,https://www.rctiplus.com/news/detail/terkini/4662615/situasi-darurat-butuh-layanan-ambulans-kini-cukup-hubungi-nomor-112,2026-11-26,terverifikasi
+SMG-002,hotline,112,,Call Center 112 - semua kedaruratan (gratis),True,https://peraturan.bpk.go.id/Download/192244/perwal22_2019.pdf,2026-11-26,terverifikasi
+SMG-003,hotline,113,,Nomor darurat kebakaran 113,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,terverifikasi
+SMG-003,telepon,0247605871,,Telepon kantor,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,terverifikasi
+SMG-003,telepon,0247607076,,Telepon kantor,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,terverifikasi
+SMG-003,whatsapp,,628156971113,"WhatsApp laporan kebakaran (rilis Pemkot via RRI, Jul 2026)",True,https://rri.co.id/semarang/regional/2599591/hadapi-kemarau-ekstrem-agustina-instruksikan-damkar-dinkes-dlh-siaga-penuh,2026-11-26,terverifikasi
+SMG-003,whatsapp,,6281567700113,"WhatsApp laporan kebakaran (rilis Pemkot via RRI, Jul 2026)",True,https://rri.co.id/semarang/regional/2599591/hadapi-kemarau-ekstrem-agustina-instruksikan-damkar-dinkes-dlh-siaga-penuh,2026-11-26,terverifikasi
+SMG-004,hotline,113,,Nomor darurat kebakaran 113,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-004,telepon,0247605871,,Telepon kantor,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-005,hotline,113,,Nomor darurat kebakaran 113,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-005,telepon,0247605871,,Telepon kantor,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-006,hotline,113,,Nomor darurat kebakaran 113,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-006,telepon,0247605871,,Telepon kantor,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-007,hotline,113,,Nomor darurat kebakaran 113,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-007,telepon,0247605871,,Telepon kantor,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-008,hotline,113,,Nomor darurat kebakaran 113,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-008,telepon,0247605871,,Telepon kantor,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-009,hotline,113,,Nomor darurat kebakaran 113,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-009,telepon,0247605871,,Telepon kantor,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-010,hotline,113,,Nomor darurat kebakaran 113,True,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-010,telepon,0247605871,,Telepon kantor,False,https://ppid.semarangkota.go.id/kb/pemadaman-kebakaran-kota-semarang-2/,2026-11-26,belum_terverifikasi
+SMG-011,telepon,0246730212,,Telepon kantor,False,https://bpbd.semarangkota.go.id/Kontak,2026-11-26,terverifikasi
+SMG-011,telepon,08122010051,,Telepon kantor,False,https://bpbd.semarangkota.go.id/Kontak,2026-11-26,terverifikasi
+SMG-012,hotline,115,,Nomor darurat SAR nasional 115,True,https://semarang.basarnas.go.id/storage/files/6/Tahun%202023/Laporan%20Kinerja%20KPP%20Semarang%202023.pdf,2026-11-26,terverifikasi
+SMG-012,telepon,0247629192,,Telepon kantor,False,https://semarang.basarnas.go.id/storage/files/6/Tahun%202023/Laporan%20Kinerja%20KPP%20Semarang%202023.pdf,2026-11-26,terverifikasi
+SMG-012,telepon,0247628345,,Telepon kantor,False,https://semarang.basarnas.go.id/storage/files/6/Tahun%202023/Laporan%20Kinerja%20KPP%20Semarang%202023.pdf,2026-11-26,terverifikasi
+SMG-013,telepon,088886509262,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-013,telepon,0248413476,,Telepon rumah sakit,False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-014,telepon,02486466000,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-015,telepon,0248310076,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-016,telepon,0246580019,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-017,telepon,0246711500,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-018,telepon,0247605378,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-018,whatsapp,,6281325656399,WhatsApp pengaduan/informasi (SK standar pelayanan) - bukan khusus IGD,False,https://sippn.menpan.go.id/images/article/temp/_SK_STANDAR_PELAYANAN_PUBLIK_RSDA-20240905022507.pdf,2026-11-26,terverifikasi
+SMG-019,telepon,0243555944,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-020,telepon,02476928020,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-020,telepon,02476928022,,IGD,True,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-021,telepon,0243546040,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-022,telepon,0243542224,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-023,telepon,0248411800,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-024,telepon,0248444625,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-025,telepon,0246720947,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-026,telepon,02435309002,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-027,telepon,0247471519,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-028,telepon,0247466525,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-029,telepon,0248442525,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-030,telepon,1500488,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-031,telepon,0247625005,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-032,telepon,1500007,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-033,telepon,02486007250,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-034,telepon,02486002222,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-035,telepon,085890661111,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-036,telepon,02435307070,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-037,telepon,082324220902,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-038,telepon,085179575337,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-039,telepon,082341288098,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-040,telepon,089648826677,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-041,telepon,0247629999,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-042,telepon,0246722564,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-043,telepon,08112966633,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-044,telepon,02486000800,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-045,telepon,082289996161,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-046,telepon,02476601005,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-047,telepon,0248315171,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-048,telepon,02476672123,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-049,telepon,0248413060,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-050,telepon,0248313543,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-051,telepon,0243546355,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://sirs.kemkes.go.id/fo/home/rekap_rs_all?id=0,2026-11-26,terverifikasi
+SMG-052,telepon,0246711771,,Telepon rumah sakit (registri SIRS Kemenkes),False,https://dinkes.semarangkota.go.id/assets/file/Profil%20Kesehatan%20Kota%20Semarang%20Tahun%202025.pdf,2026-11-26,belum_terverifikasi
+SMG-052,telepon,0246709944,,Telepon rumah sakit,False,https://dinkes.semarangkota.go.id/assets/file/Profil%20Kesehatan%20Kota%20Semarang%20Tahun%202025.pdf,2026-11-26,belum_terverifikasi
+SMG-053,telepon,0243546053,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-053,whatsapp,,6282226242789,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-054,telepon,0243552542,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-054,whatsapp,,628112692331,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-055,telepon,0243564787,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-055,whatsapp,,6285800008153,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-056,telepon,0243548550,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-056,whatsapp,,6281222233700,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-057,telepon,0243546061,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-057,whatsapp,,628112629888,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-058,telepon,0248444808,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-058,whatsapp,,6281229832233,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-059,telepon,0247606065,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-059,whatsapp,,628112622522,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-060,telepon,0247610207,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-060,whatsapp,,628112510207,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-061,telepon,0247601883,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-061,whatsapp,,6289512777775,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-062,telepon,0247610084,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-062,whatsapp,,628112666639,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-063,telepon,0247610212,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-063,whatsapp,,6282374607676,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-064,telepon,0246711855,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-064,whatsapp,,6281228860300,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-065,telepon,0248310515,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-065,whatsapp,,6289603355557,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-066,telepon,0248312573,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-066,whatsapp,,6281929999925,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-067,telepon,0248445809,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-067,whatsapp,,628122010117,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-068,telepon,0246584188,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-068,whatsapp,,6281219242442,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-069,telepon,0246713083,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-069,whatsapp,,6289520669000,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-070,telepon,0246717053,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-070,whatsapp,,6281249500200,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-071,telepon,02470797382,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-071,whatsapp,,628112999608,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-072,telepon,0247472460,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-072,whatsapp,,6289522688881,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-073,telepon,0247462711,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-073,whatsapp,,62890522688881,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-074,telepon,0248508322,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-074,whatsapp,,6289505030003,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-075,telepon,0248661743,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-075,whatsapp,,6282133578907,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-076,telepon,0247612927,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-076,whatsapp,,6281327800200,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-077,telepon,0248311470,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-077,whatsapp,,6282123333140,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-078,telepon,0248662080,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-078,whatsapp,,6282118184488,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-079,telepon,0247711083,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-079,whatsapp,,6281390942001,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-080,whatsapp,,6281127008945,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-081,whatsapp,,6285143254710,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-082,whatsapp,,6281313701163,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-083,telepon,0248414894,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-083,whatsapp,,6282331689090,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-084,telepon,0243540035,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-084,whatsapp,,6289527659050,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-085,telepon,0246717051,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-085,whatsapp,,6289675339666,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-086,telepon,0247474113,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-086,whatsapp,,628112710404,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-087,telepon,0247472852,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-087,whatsapp,,62895332947444,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-088,telepon,02470783410,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-088,whatsapp,,6281344433073,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-089,telepon,0247608795,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-089,whatsapp,,6281325303434,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-090,telepon,0248660675,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-090,whatsapp,,6282330088800,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-091,telepon,0246584353,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-091,whatsapp,,6281241415533,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-092,telepon,024693214,,Telepon puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-092,whatsapp,,6281345232324,WhatsApp puskesmas (Dinkes Kota Semarang),False,http://dinkes.semarangkota.go.id/index.php/content/menu/11,2026-11-26,terverifikasi
+SMG-093,telepon,0248444444,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-094,telepon,0246716191,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-095,telepon,0243545162,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-096,telepon,0243545175,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-097,telepon,0247625680,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-098,telepon,0248454998,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-099,telepon,0246719205,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-100,telepon,0248315123,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-101,telepon,0246710863,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-102,telepon,0247611544,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-104,telepon,0247617969,,Telepon kantor,False,https://infomudik.semarangkota.go.id/halaman/daftar/12,2026-11-26,terverifikasi
+SMG-105,telepon,02470766983,,Telepon kantor,False,https://idalamat.com/alamat/43931/polsek-tembalang-semarang,2026-11-26,sebagian
+SMG-106,telepon,0246581470,,Telepon kantor,False,https://seputarsemarang.com/kantor-polisi-semarang/,2026-11-26,sebagian
+SMG-107,telepon,0247461314,,Telepon kantor,False,https://seputarsemarang.com/kantor-polisi-semarang/,2026-11-26,sebagian
+SMG-108,telepon,0246932110,,Telepon kantor,False,https://seputarsemarang.com/kantor-polisi-semarang/,2026-11-26,sebagian
+SMG-109,telepon,0294571566,,Telepon kantor,False,https://seputarsemarang.com/kantor-polisi-semarang/,2026-11-26,sebagian
+SMG-110,telepon,0248449681,,Telepon kantor,False,https://seputarsemarang.com/kantor-polisi-semarang/,2026-11-26,sebagian
+SMG-110,telepon,0248311382,,Telepon kantor,False,https://seputarsemarang.com/kantor-polisi-semarang/,2026-11-26,sebagian
+SMG-110,telepon,0248449683,,Telepon kantor,False,https://seputarsemarang.com/kantor-polisi-semarang/,2026-11-26,sebagian
