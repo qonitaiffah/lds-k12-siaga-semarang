@@ -6,14 +6,14 @@ import { useAuth } from '../lib/auth'
 export default function Layout() {
   const [open, setOpen] = useState(false)
   const loc = useLocation()
-  const { isAdmin } = useAuth()
+  const { isAdmin, session } = useAuth()
   const links = [
     { to: '/', label: 'Cari Bantuan', icon: Map, end: true },
     ...(isAdmin ? [
       { to: '/analitik', label: 'Analitik', icon: BarChart3 },
       { to: '/data', label: 'Data & Metodologi', icon: Database },
     ] : []),
-    { to: '/admin', label: 'Admin', icon: ShieldCheck },
+    ...(session ? [{ to: '/admin', label: 'Admin', icon: ShieldCheck }] : []),
   ]
   return (
     <>
@@ -48,6 +48,7 @@ export default function Layout() {
             <div style={{ color: '#fff', fontWeight: 700, marginBottom: 8 }}>Proyek</div>
             <div>Tugas Lab Sains Data — Bisnis Digital FEB UNDIP, 2026</div>
             <div style={{ marginTop: 6 }}>Peta © OpenStreetMap contributors, © CARTO</div>
+            <div style={{ marginTop: 10 }}><NavLink to="/admin" style={{ color: '#6f82a8', fontSize: 12 }}>Masuk admin</NavLink></div>
           </div>
         </div>
       </footer>
