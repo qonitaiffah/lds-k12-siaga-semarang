@@ -18,3 +18,4 @@ Format: tanggal, nama, perintah, hasil, dan apa yang dicek manusia.
 | Isi kecamatan fasilitas yang kosong | Diisi dengan poligon OSM / tetangga terdekat / alamat manual | Mengecek 5 fasilitas yang diisi dari alamat; Semarang Utara tetap 0 fasilitas (celah data) |
 | Ekspor hasil untuk dashboard & laporan | 5 CSV di folder data (profil_kecamatan, tren_tahunan, prediksi_2026, pola_hujan_bulanan, fasilitas_kecamatan_terisi) | Membuka profil_kecamatan.csv, ada 16 kecamatan |
 | Prediksi kejadian 2026 | Regresi linear kebakaran & bencana, R² sangat rendah | Mencatat bahwa prediksi hanya gambaran kasar |
+| Run ulang notebook setelah facilities.csv diperbarui (PR #3) dan isi SMG-076 (Puskesmas Purwoyoso → Ngaliyan) | Semua fasilitas berkecamatan kecuali 2 layanan tingkat kota; prioritas: Semarang Utara, Genuk, Gayamsari, Tembalang, Pedurungan | Mengecek output bagian 2 (masih kosong 0) dan mengecek kelurahan Purwoyoso ada di Kec. Ngaliyan |

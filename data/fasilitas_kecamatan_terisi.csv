@@ -51,45 +51,45 @@ SMG-049,rumah_sakit,Semarang Timur,Semarang Timur,data asli
 SMG-050,rumah_sakit,Semarang Selatan,Semarang Selatan,data asli
 SMG-051,rumah_sakit,Semarang Timur,Semarang Timur,data asli
 SMG-052,rumah_sakit,Pedurungan,Pedurungan,data asli
-SMG-053,puskesmas,,Semarang Tengah,tetangga terdekat (1.31 km)
-SMG-054,puskesmas,,Semarang Tengah,tetangga terdekat (0.57 km)
-SMG-055,puskesmas,,Semarang Tengah,tetangga terdekat (0.87 km)
-SMG-056,puskesmas,,Semarang Barat,tetangga terdekat (0.80 km)
-SMG-057,puskesmas,,Semarang Timur,tetangga terdekat (0.43 km)
-SMG-058,puskesmas,,Semarang Selatan,tetangga terdekat (0.22 km)
-SMG-059,puskesmas,,Semarang Barat,tetangga terdekat (0.52 km)
-SMG-060,puskesmas,,Semarang Barat,tetangga terdekat (1.05 km)
-SMG-061,puskesmas,,Semarang Barat,tetangga terdekat (2.15 km)
-SMG-062,puskesmas,,Semarang Barat,tetangga terdekat (0.80 km)
-SMG-063,puskesmas,,Gajahmungkur,tetangga terdekat (1.36 km)
+SMG-053,puskesmas,Semarang Tengah,Semarang Tengah,data asli
+SMG-054,puskesmas,Semarang Tengah,Semarang Tengah,data asli
+SMG-055,puskesmas,Semarang Utara,Semarang Utara,data asli
+SMG-056,puskesmas,Semarang Utara,Semarang Utara,data asli
+SMG-057,puskesmas,Semarang Timur,Semarang Timur,data asli
+SMG-058,puskesmas,Semarang Selatan,Semarang Selatan,data asli
+SMG-059,puskesmas,Semarang Barat,Semarang Barat,data asli
+SMG-060,puskesmas,Semarang Barat,Semarang Barat,data asli
+SMG-061,puskesmas,Semarang Barat,Semarang Barat,data asli
+SMG-062,puskesmas,Semarang Barat,Semarang Barat,data asli
+SMG-063,puskesmas,Semarang Barat,Semarang Barat,data asli
 SMG-064,puskesmas,Gayamsari,Gayamsari,data asli
-SMG-065,puskesmas,,Candisari,tetangga terdekat (0.54 km)
-SMG-066,puskesmas,,Candisari,tetangga terdekat (0.28 km)
-SMG-067,puskesmas,,Gajahmungkur,tetangga terdekat (1.71 km)
+SMG-065,puskesmas,Candisari,Candisari,data asli
+SMG-066,puskesmas,Candisari,Candisari,data asli
+SMG-067,puskesmas,Gajahmungkur,Gajahmungkur,data asli
 SMG-068,puskesmas,Genuk,Genuk,data asli
-SMG-069,puskesmas,,Pedurungan,tetangga terdekat (1.50 km)
-SMG-070,puskesmas,,Tembalang,tetangga terdekat (0.31 km)
-SMG-071,puskesmas,,Tembalang,tetangga terdekat (2.50 km)
-SMG-072,puskesmas,,Banyumanik,tetangga terdekat (0.94 km)
-SMG-073,puskesmas,,Banyumanik,tetangga terdekat (2.08 km)
-SMG-074,puskesmas,,Banyumanik,tetangga terdekat (2.86 km)
-SMG-075,puskesmas,,Ngaliyan,tetangga terdekat (0.60 km)
-SMG-076,puskesmas,,,
-SMG-077,puskesmas,,Semarang Tengah,tetangga terdekat (0.26 km)
-SMG-078,puskesmas,,Ngaliyan,tetangga terdekat (2.73 km)
+SMG-069,puskesmas,Pedurungan,Pedurungan,data asli
+SMG-070,puskesmas,Tembalang,Tembalang,data asli
+SMG-071,puskesmas,Tembalang,Tembalang,data asli
+SMG-072,puskesmas,Banyumanik,Banyumanik,data asli
+SMG-073,puskesmas,Banyumanik,Banyumanik,data asli
+SMG-074,puskesmas,Gunungpati,Gunungpati,data asli
+SMG-075,puskesmas,Ngaliyan,Ngaliyan,data asli
+SMG-076,puskesmas,,Ngaliyan,alamat (manual)
+SMG-077,puskesmas,Semarang Selatan,Semarang Selatan,data asli
+SMG-078,puskesmas,Tugu,Tugu,data asli
 SMG-079,puskesmas,Mijen,Mijen,data asli
 SMG-080,puskesmas,,Pedurungan,alamat (manual)
 SMG-081,puskesmas,,Tembalang,alamat (manual)
 SMG-082,puskesmas,,Gayamsari,alamat (manual)
-SMG-083,puskesmas,,Semarang Timur,tetangga terdekat (0.51 km)
-SMG-084,puskesmas,,Semarang Timur,tetangga terdekat (0.81 km)
-SMG-085,puskesmas,,Gayamsari,tetangga terdekat (2.27 km)
-SMG-086,puskesmas,,Gajahmungkur,tetangga terdekat (1.88 km)
-SMG-087,puskesmas,,Banyumanik,tetangga terdekat (0.61 km)
-SMG-088,puskesmas,,Gunungpati,tetangga terdekat (3.63 km)
+SMG-083,puskesmas,Semarang Timur,Semarang Timur,data asli
+SMG-084,puskesmas,Semarang Timur,Semarang Timur,data asli
+SMG-085,puskesmas,Pedurungan,Pedurungan,data asli
+SMG-086,puskesmas,Banyumanik,Banyumanik,data asli
+SMG-087,puskesmas,Banyumanik,Banyumanik,data asli
+SMG-088,puskesmas,Mijen,Mijen,data asli
 SMG-089,puskesmas,Ngaliyan,Ngaliyan,data asli
-SMG-090,puskesmas,,Ngaliyan,tetangga terdekat (5.80 km)
-SMG-091,puskesmas,,Pedurungan,tetangga terdekat (3.09 km)
+SMG-090,puskesmas,Tugu,Tugu,data asli
+SMG-091,puskesmas,Genuk,Genuk,data asli
 SMG-092,puskesmas,Gunungpati,Gunungpati,data asli
 SMG-093,kepolisian,Semarang Selatan,Semarang Selatan,data asli
 SMG-094,kepolisian,Gayamsari,Gayamsari,data asli
